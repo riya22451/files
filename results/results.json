@@ -1,0 +1,98 @@
+{
+  "Classical SVM": {
+    "accuracy": 0.794,
+    "precision": 0.9060773480662984,
+    "recall": 0.656,
+    "f1": 0.7610208816705336,
+    "confusion_matrix": [
+      [
+        233,
+        17
+      ],
+      [
+        86,
+        164
+      ]
+    ]
+  },
+  "Classical Random Forest": {
+    "accuracy": 0.798,
+    "precision": 0.9162011173184358,
+    "recall": 0.656,
+    "f1": 0.7645687645687645,
+    "confusion_matrix": [
+      [
+        235,
+        15
+      ],
+      [
+        86,
+        164
+      ]
+    ]
+  },
+  "Classical MLP": {
+    "accuracy": 0.838,
+    "precision": 0.9567567567567568,
+    "recall": 0.708,
+    "f1": 0.8137931034482758,
+    "confusion_matrix": [
+      [
+        242,
+        8
+      ],
+      [
+        73,
+        177
+      ]
+    ]
+  },
+  "VQC": {
+    "accuracy": 0.778,
+    "precision": 0.986013986013986,
+    "recall": 0.564,
+    "f1": 0.7175572519083969,
+    "confusion_matrix": [
+      [
+        248,
+        2
+      ],
+      [
+        109,
+        141
+      ]
+    ]
+  },
+  "Hybrid QNN": {
+    "accuracy": 0.796,
+    "precision": 0.9204545454545454,
+    "recall": 0.648,
+    "f1": 0.7605633802816901,
+    "confusion_matrix": [
+      [
+        236,
+        14
+      ],
+      [
+        88,
+        162
+      ]
+    ]
+  },
+  "Quantum SVM": {
+    "accuracy": 0.8,
+    "precision": 0.9166666666666666,
+    "recall": 0.66,
+    "f1": 0.7674418604651163,
+    "confusion_matrix": [
+      [
+        47,
+        3
+      ],
+      [
+        17,
+        33
+      ]
+    ]
+  }
+}
